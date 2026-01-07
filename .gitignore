@@ -1,0 +1,10 @@
+# Ignore everything
+*
+
+# But not these files
+!password_generator.py
+!password_options.template.json
+!README.md
+
+# And not this directory
+!.gitignore
